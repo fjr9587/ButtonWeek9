@@ -9,6 +9,8 @@ int button3Pin = 38;
 int button4Pin = 39;
 int button5Pin = 31;
 
+int led1 = 12;
+
 BetterButton button1(button1Pin, 0);
 BetterButton button2(button2Pin, 1);
 BetterButton button3(button3Pin, 2);
